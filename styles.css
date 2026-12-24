@@ -313,6 +313,15 @@ section > p {
   line-height: 1.5rem;
 }
 
+.experience-list {
+  row-gap: 0.875rem;
+}
+
+.experience-detail {
+  grid-column: 1 / -1;
+  padding-inline-start: 0.875rem;
+}
+
 .plain-list {
   margin: 0;
   padding: 0;
